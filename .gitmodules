@@ -90,3 +90,6 @@
 [submodule "nix"]
 	path = nix
 	url = git@github.com:manteapi/nix.git
+[submodule "atuin"]
+	path = atuin
+	url = git@github.com:manteapi/atuin.git

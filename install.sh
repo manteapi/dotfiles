@@ -63,3 +63,7 @@ cd ..
 cd ./nix
 sh install.sh
 cd ..
+
+cd ./atuin
+sh install.sh
+cd ..

@@ -63,3 +63,7 @@ cd ..
 cd ./nix
 sh uninstall.sh
 cd ..
+
+cd ./atuin
+sh uninstall.sh
+cd ..
